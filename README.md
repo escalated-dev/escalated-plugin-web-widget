@@ -24,4 +24,4 @@ This plugin is meant to give you an embeddable support widget for any website, b
 
 ## License
 
-MIT. Copyright (c) 2026 Escalated.dev. See [LICENSE](LICENSE).
+AGPL-3.0. Copyright (c) 2026 Escalated.dev. See [LICENSE](LICENSE).
