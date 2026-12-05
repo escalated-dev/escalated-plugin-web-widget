@@ -1,6 +1,7 @@
 {
   "name": "@escalated-dev/plugin-web-widget",
   "version": "0.1.0",
+  "license": "AGPL-3.0-only",
   "description": "Unreleased experimental support widget prototype; not available for merchant use",
   "private": true,
   "main": "build/index.js",
